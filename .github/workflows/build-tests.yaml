@@ -14,7 +14,7 @@ jobs:
       matrix:
         include:
           - name: Build Linux Rebel Editor
-            os: ubuntu-24.04
+            os: ubuntu-latest
             artifact: linux-editor
             build-options: production=yes target=release_debug
 
@@ -24,7 +24,7 @@ jobs:
             build-options: platform=windows production=yes target=release_debug
 
           - name: Build Windows Rebel Editor using MSVC
-            os: windows-2022
+            os: windows-latest
             artifact: windows-editor-msvc
             build-options: production=yes target=release_debug
 
